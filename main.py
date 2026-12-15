@@ -1,7 +1,7 @@
 import os
 
-ENTRY = ("3:02 AM: we were green for 11 seconds. Best moment of my life. "
-         "Wanted you awake for it. It's gone now. Never mind. Still holding.")
+ENTRY = ("3:23 AM: Position -$412. I have recalculated this 60 times "
+         "hoping it would be a different number. It is not.")
 
 
 def main():
